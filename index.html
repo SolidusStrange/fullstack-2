@@ -7,8 +7,10 @@
   <!-- importa los iconos usados en la página -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
   <link rel="stylesheet" href="css/estilos.css">
+  <!-- app.js contiene la lógica. defer hace que se ejecute después de interpretar el HTML. -->
   <script src="js/app.js" defer></script>
 </head>
+<!-- data-page="inicio" tells app.js which initializer to execute on this page. -->
 <body data-page="inicio">
   <!-- muestra el nombre de la clínica y la sesión activa -->
   <header>
@@ -23,6 +25,7 @@
       <h2 id="titulo-especialidades"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Solicita una cita</h2>
       <p>Elige una especialidad para consultar a sus médicos disponibles.</p>
 
+      <!-- El id="especialidad" es buscado por app.js para cargar las opciones y escuchar change. -->
       <label for="especialidad">Especialidad</label><br>
       <select id="especialidad" name="especialidad">
         <option value="">-- Selecciona una especialidad --</option>
@@ -33,12 +36,14 @@
     <section aria-labelledby="titulo-medicos">
       <h2 id="titulo-medicos"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i> Médicos</h2>
       <p id="mensaje-medicos" aria-live="polite">Selecciona una especialidad para ver los médicos.</p>
+      <!-- Contenedor vacío: mostrarMedicos() inserta aquí las tarjetas dinámicamente. -->
       <div id="lista-medicos"></div>
     </section>
 
     <!-- muestra las citas del usuario -->
     <section aria-labelledby="titulo-mis-citas">
       <h2 id="titulo-mis-citas"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Mis citas</h2>
+      <!-- mostrarMisCitas() inserta aquí las reservas del usuario actual. -->
       <div id="mis-citas"></div>
     </section>
   </main>

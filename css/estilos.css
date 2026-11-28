@@ -1,4 +1,9 @@
-/* guarda los colores usados en la página */
+/*
+ * PERSONALIZACIÓN VISUAL RÁPIDA
+ * Cambia estas variables para modificar los colores de todo el sitio.
+ * Se reutilizan con var(--nombre) en las reglas que aparecen más abajo.
+ * Ejemplo: --azul es el color principal de botones, iconos y enlaces.
+ */
 :root {
     --azul: #176b87;
     --azul-oscuro: #114b5f;
@@ -15,7 +20,8 @@
     box-sizing: border-box;
 }
 
-/* da el estilo general de la página */
+/* CUERPO GENERAL: fondo, color de texto y tipografía.
+   Puedes cambiar font-family, line-height o background sin tocar JavaScript. */
 body {
     margin: 0;
     background: var(--fondo);
@@ -24,7 +30,8 @@ body {
     line-height: 1.5;
 }
 
-/* organiza la parte superior de cada página */
+/* ENCABEZADO: flex organiza logo/título y enlaces en una fila con salto de línea.
+   Ajustables: gap (separación), padding (espacio interior) y background (fondo). */
 header {
     display: flex;
     align-items: center;
@@ -36,6 +43,7 @@ header {
     border-bottom: 1px solid var(--borde);
 }
 
+/* Título principal: modifica font-size para hacerlo más grande o pequeño. */
 header h1 {
     margin: 0;
     color: var(--azul-oscuro);
@@ -57,13 +65,16 @@ header #saludo-usuario {
     color: #5d6d75;
 }
 
-/* centra el contenido principal */
+/* CONTENIDO CENTRAL: el ancho máximo es 960px.
+   Para dar más espacio, aumenta 960px; margin auto mantiene el bloque centrado. */
 main {
     width: min(100% - 32px, 960px);
     margin: 32px auto;
 }
 
-/* da forma a cada bloque de contenido */
+/* SECCIONES: cada bloque blanco de las páginas.
+   Ajusta margin-bottom (separación entre secciones), padding (espacio interno),
+   border-radius (esquinas) o border (contorno). */
 section {
     margin-bottom: 20px;
     padding: 24px;
@@ -72,6 +83,7 @@ section {
     border-radius: 8px;
 }
 
+/* En login y registro se usa un ancho menor para que los formularios no queden extendidos. */
 body[data-page="login"] main,
 body[data-page="registro"] main {
     width: min(100% - 32px, 480px);
@@ -103,7 +115,8 @@ label {
     font-weight: bold;
 }
 
-/* da el mismo estilo a los campos del formulario */
+/* FORMULARIOS: estilos compartidos por input, textarea y select.
+   Ajustables: padding, font-size (mediante font), border y border-radius. */
 input,
 textarea,
 select {
@@ -127,7 +140,8 @@ select:focus {
     border-color: var(--azul);
 }
 
-/* da estilo a los botones y enlaces de reserva */
+/* BOTONES Y ENLACES DE MÉDICOS: el selector agrupa controles con apariencia común.
+   Para cambiar la altura, modifica padding; para el color, usa --azul. */
 button,
 #lista-medicos a {
     display: inline-block;
@@ -168,7 +182,9 @@ a {
     font-weight: bold;
 }
 
-/* ordena las tarjetas de los médicos */
+/* TARJETAS DE MÉDICOS: display:grid crea columnas responsivas.
+   minmax(210px, 1fr) significa que cada tarjeta intenta medir al menos 210px
+   y reparte el espacio restante. gap define la distancia entre tarjetas. */
 #lista-medicos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -207,52 +223,6 @@ a {
     border-radius: 5px;
 }
 
-#titulo-calendario {
-    margin-bottom: 12px;
-}
-
-#mes-actual {
-    display: inline-block;
-    min-width: 150px;
-    margin: 0 8px;
-    text-align: center;
-    color: var(--azul-oscuro);
-}
-
-#mes-anterior,
-#mes-siguiente {
-    padding: 5px 10px;
-}
-
-/* organiza los días del calendario */
-table {
-    width: 100%;
-    margin-top: 16px;
-    border-collapse: collapse;
-}
-
-th {
-    padding: 8px 4px;
-    color: var(--azul-oscuro);
-    font-size: 0.85rem;
-}
-
-td {
-    width: 14.28%;
-    height: 46px;
-    padding: 3px;
-    text-align: center;
-    border: 1px solid #edf1f2;
-}
-
-.boton-dia {
-    width: 100%;
-    min-height: 36px;
-    padding: 5px 2px;
-    font-weight: normal;
-}
-
-.boton-dia[aria-pressed="true"],
 .boton-hora[aria-pressed="true"] {
     background: var(--azul-oscuro);
     border-color: var(--azul-oscuro);
@@ -282,7 +252,55 @@ legend {
     font-weight: normal;
 }
 
-/* ajusta la página para pantallas pequeñas */
+/* BADGE DE CONTEO: apariencia de la etiqueta "N citas tomadas".
+   Cambia font-size, padding, background o border-radius para personalizarla. */
+.badge-citas {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 3px 10px;
+    font-size: 0.82rem;
+    color: var(--azul-oscuro);
+    background: var(--celeste);
+    border: 1px solid #bfe3ed;
+    border-radius: 20px;
+}
+
+/* FILAS DE CITAS: flex distribuye el texto y el botón Cancelar.
+   justify-content:space-between empuja el botón hacia el extremo derecho. */
+#mis-citas li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+#mis-citas li:last-child {
+    border-bottom: none;
+}
+
+.boton-cancelar {
+    flex-shrink: 0;
+    padding: 5px 12px;
+    font-size: 0.85rem;
+    font-weight: normal;
+    color: var(--alerta);
+    background: #fff0f0;
+    border: 1px solid #f5c2c2;
+    border-radius: 5px;
+}
+
+.boton-cancelar:hover {
+    background: #fddcdc;
+    border-color: var(--alerta);
+    color: var(--alerta);
+}
+
+/* RESPONSIVE / MÓVILES:
+   Estas reglas se activan cuando la pantalla mide 600px o menos.
+   Se reducen los márgenes y el padding para aprovechar el ancho disponible.
+   Puedes ajustar el punto de corte (600px) si necesitas otro comportamiento. */
 @media (max-width: 600px) {
     header {
         padding: 14px 16px;
@@ -302,16 +320,4 @@ legend {
         padding: 18px;
     }
 
-    th {
-        font-size: 0.7rem;
-    }
-
-    td {
-        height: 40px;
-    }
-
-    .boton-dia {
-        min-height: 30px;
-        font-size: 0.78rem;
-    }
 }

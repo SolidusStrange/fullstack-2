@@ -7,8 +7,10 @@
   <!-- importa los iconos usados en la página -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
   <link rel="stylesheet" href="css/estilos.css">
+  <!-- Lógica compartida de la aplicación. -->
   <script src="js/app.js" defer></script>
 </head>
+<!-- data-page="registro" tells app.js which initializer to execute on this page. -->
 <body data-page="registro">
   <!-- muestra el título y el enlace para volver -->
   <header>
@@ -23,6 +25,7 @@
       <h2 id="titulo-registro"><i class="fa-solid fa-user-plus" aria-hidden="true"></i> Crear una cuenta</h2>
       <p>La contraseña debe tener al menos 8 caracteres, una letra mayúscula y una letra minúscula.</p>
 
+      <!-- Los id de los campos deben coincidir con los selectores de iniciarRegistro(). -->
       <form id="form-registro">
         <p>
           <label for="nombre-registro">Nombre completo</label><br>
@@ -44,6 +47,7 @@
       </form>
 
       <!-- muestra avisos del registro -->
+      <!-- Zona para mensajes de validación y confirmación del registro. -->
       <p id="mensaje-registro" role="alert" aria-live="polite"></p>
     </section>
   </main>

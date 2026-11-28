@@ -7,9 +7,11 @@
   <!-- importa los iconos usados en la página -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
   <link rel="stylesheet" href="css/estilos.css">
+  <!-- La lógica compartida se carga después de interpretar el HTML. -->
   <script src="js/app.js" defer></script>
 </head>
 
+<!-- data-page="login" tells app.js which initializer to execute on this page. -->
 <body data-page="login">
   <!-- muestra la parte superior del acceso -->
   <header>
@@ -23,6 +25,7 @@
       <h2 id="titulo-login">Iniciar sesión</h2>
       <p>Usa el acceso de prueba: <strong>admin</strong> / <strong>admin</strong>.</p>
 
+      <!-- app.js escucha submit de este formulario y lee los campos por sus id. -->
       <form id="form-login">
         <p>
           <label for="usuario">Usuario</label><br>
@@ -36,6 +39,7 @@
       </form>
 
       <!-- muestra avisos al iniciar sesión -->
+      <!-- app.js escribe aquí los errores de autenticación. -->
       <p id="mensaje-login" role="alert" aria-live="polite"></p>
       <p>¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a>.</p>
     </section>
