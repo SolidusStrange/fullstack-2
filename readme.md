@@ -21,24 +21,6 @@ Prototipo frontend para simular el portal de una clínica. Permite iniciar sesi�
 - `js/app.js`: datos de ejemplo, funciones de almacenamiento, validaciones y lógica de las cuatro pantallas.
 - `css/estilos.css`: variables de color, distribución, tarjetas, botones, formularios y responsive.
 
-## Cómo abrirlo
-
-1. Descomprime el proyecto.
-2. Abre la carpeta en Visual Studio Code.
-3. Ejecuta `login.html` con Live Server o un servidor local sencillo.
-4. Credenciales precargadas de demostración: usuario `admin`, contraseña `admin`.
-5. También puedes crear una cuenta desde `registro.html`.
-
-## Dónde modificar datos
-
-En la parte superior de `js/app.js` están los arreglos `usuarios`, `medicos`, `disponibilidad` y `citasIniciales`. Los médicos se relacionan con la agenda mediante `id` / `medicoId`. Las especialidades no tienen un catálogo separado: se generan leyendo la propiedad `especialidad` de cada médico.
-
-## Limitaciones importantes
-
-Este proyecto es una demostración académica, no un sistema clínico real. No tiene backend, base de datos, roles administrativos ni autenticación segura. Las contraseñas se almacenan en texto plano en localStorage; los datos solo persisten en el navegador donde se ejecuta la aplicación. No se deben usar datos personales ni información real de pacientes.
-
-## Limpieza de datos de prueba
-
 Para borrar los datos locales desde la consola del navegador:
 
 ```js
