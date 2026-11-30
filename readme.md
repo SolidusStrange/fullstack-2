@@ -48,9 +48,3 @@ localStorage.removeItem("clinicaSaludUsuariosRegistrados");
 ```
 
 Esto elimina citas guardadas, sesión y usuarios registrados de ese navegador. Las citas iniciales volverán a mostrarse al quitar `clinicaSaludCitas`.
-
-## Guía de comprensión y defensa
-
-En `docs/Guia_defensa_proyecto_Clinica_Salud.docx` se incluye una guía para estudiar la arquitectura, seguir el flujo de la aplicación y preparar preguntas de defensa sobre médicos, especialidades, citas, conteos, HTML, CSS, JavaScript y localStorage.
-
-Los archivos fuente contienen comentarios añadidos para indicar qué hace cada bloque y dónde modificar los datos o la presentación. Los comentarios no agregan funciones nuevas ni cambian las reglas de negocio.
