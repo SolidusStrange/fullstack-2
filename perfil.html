@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi perfil | Clínica Salud</title>
+  <link rel="stylesheet" href="css/perfil.css">
+  <script src="js/perfil.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Clínica Salud</h1>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+  <main>
+    <section>
+      <h2>Mi perfil</h2>
+      <p>Datos personales</p>
+      <form id="formulario-perfil" novalidate>
+        <label for="nombre">Nombre completo</label><input id="nombre" type="text" required><label for="correo">Correo electrónico</label><input id="correo" type="email" required><label for="telefono">Teléfono</label><input id="telefono" type="tel" required><button type="submit">Guardar perfil</button>
+      </form>
+      <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      <p class="ayuda">Módulo desarrollado por Andrés. Los datos se guardan en este navegador para fines de demostración.</p>
+    </section>
+  </main>
+</body>
+</html>

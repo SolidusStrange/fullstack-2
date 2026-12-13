@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto de emergencia | Clínica Salud</title>
+  <link rel="stylesheet" href="css/emergencia.css">
+  <script src="js/emergencia.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Clínica Salud</h1>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+  <main>
+    <section>
+      <h2>Contacto de emergencia</h2>
+      <p>Datos de contacto de emergencia</p>
+      <form id="formulario-emergencia" novalidate>
+        <label for="nombre-contacto">Nombre del contacto</label><input id="nombre-contacto" type="text" required><label for="parentesco">Parentesco</label><select id="parentesco" required><option value="">Selecciona parentesco</option><option>Madre o padre</option><option>Pareja</option><option>Hermano/a</option><option>Hijo/a</option><option>Otro</option></select><label for="telefono-contacto">Teléfono</label><input id="telefono-contacto" type="tel" required placeholder="Ejemplo: 912345678"><button type="submit">Guardar contacto</button>
+      </form>
+      <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      <p class="ayuda">Módulo desarrollado por José. Los datos se guardan en este navegador para fines de demostración.</p>
+    </section>
+  </main>
+</body>
+</html>

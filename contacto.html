@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto con la clínica | Clínica Salud</title>
+  <link rel="stylesheet" href="css/contacto.css">
+  <script src="js/contacto.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Clínica Salud</h1>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+  <main>
+    <section>
+      <h2>Contacto con la clínica</h2>
+      <p>Envíanos tu consulta</p>
+      <form id="formulario-contacto" novalidate>
+        <label for="nombre">Nombre</label><input id="nombre" type="text" required><label for="motivo">Motivo de consulta</label><select id="motivo" required><option value="">Selecciona un motivo</option><option>Consulta general</option><option>Problema con una cita</option><option>Otra consulta</option></select><label for="mensaje-consulta">Mensaje</label><textarea id="mensaje-consulta" required placeholder="Escribe tu consulta"></textarea><button type="submit">Enviar consulta</button>
+      </form>
+      <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      <p class="ayuda">Módulo desarrollado por Simón. Los datos se guardan en este navegador para fines de demostración.</p>
+    </section>
+  </main>
+</body>
+</html>

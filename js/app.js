@@ -45,7 +45,7 @@ const medicos = [
 // La clave exterior es el ID del médico (debe coincidir con medicos[].id).
 // Dentro se agregan fechas en formato AAAA-MM-DD y un ARRAY de horas HH:MM.
 // Ejemplo:
-// 5: { "2026-11-30": ["09:00", "09:30", "10:00"] }
+// 5: { "2026-12-14": ["09:00", "09:30", "10:00"] }
 // Si agregas un médico al catálogo pero no agregas esta sección, no podrá
 // acceder a la pantalla de reserva porque iniciarCitas valida disponibilidad.
 // guarda las horas de atención de cada médico
@@ -53,20 +53,20 @@ const medicos = [
 // para agregar horas nuevas: añadir la fecha y las horas al médico correspondiente
 const disponibilidad = {
     1: {
-        "2026-10-24": ["09:00", "10:00", "11:00"],
-        "2026-10-26": ["14:00", "15:00"]
+        "2026-12-14": ["09:00", "10:00", "11:00"],
+        "2026-12-16": ["14:00", "15:00"]
     },
     2: {
-        "2026-10-24": ["12:00", "15:00"],
-        "2026-10-27": ["09:00", "10:00"]
+        "2026-12-15": ["12:00", "15:00"],
+        "2026-12-17": ["09:00", "10:00"]
     },
     3: {
-        "2026-10-25": ["09:30", "10:30", "11:30"],
-        "2026-10-28": ["14:30", "15:30"]
+        "2026-12-14": ["09:30", "10:30", "11:30"],
+        "2026-12-18": ["14:30", "15:30"]
     },
     4: {
-        "2026-10-26": ["08:30", "09:30"],
-        "2026-10-29": ["16:00", "17:00"]
+        "2026-12-16": ["08:30", "09:30"],
+        "2026-12-18": ["16:00", "17:00"]
     }
 };
 
@@ -75,9 +75,9 @@ const disponibilidad = {
 // automáticamente después de que exista información guardada.
 // guarda citas de ejemplo para comenzar
 const citasIniciales = [
-    { medicoId: 1, fecha: "2026-10-24", hora: "09:00", paciente: "Otro paciente", motivo: "Control" },
-    { medicoId: 3, fecha: "2026-10-25", hora: "10:30", paciente: "Otro paciente", motivo: "Control" },
-    { medicoId: 4, fecha: "2026-10-26", hora: "08:30", paciente: "Otro paciente", motivo: "Control" }
+    { medicoId: 1, fecha: "2026-12-14", hora: "09:00", paciente: "Otro paciente", motivo: "Control" },
+    { medicoId: 3, fecha: "2026-12-14", hora: "10:30", paciente: "Otro paciente", motivo: "Control" },
+    { medicoId: 4, fecha: "2026-12-16", hora: "08:30", paciente: "Otro paciente", motivo: "Control" }
 ];
 
 // CLAVES DE localStorage: son los nombres con los que el navegador identifica

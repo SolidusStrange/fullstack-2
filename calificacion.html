@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calificar atención | Clínica Salud</title>
+  <link rel="stylesheet" href="css/calificacion.css">
+  <script src="js/calificacion.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Clínica Salud</h1>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+  <main>
+    <section>
+      <h2>Calificar atención</h2>
+      <p>Evalúa tu atención médica</p>
+      <form id="formulario-calificacion" novalidate>
+        <label for="medico">Médico</label><select id="medico"><option value="">Selecciona un médico</option><option>Dra. Ana Morales</option><option>Dr. Pablo Rojas</option><option>Dra. Camila Soto</option><option>Dr. Diego Fuentes</option></select><label for="nota">Calificación</label><select id="nota"><option value="">Selecciona estrellas</option><option value="1">1 estrella</option><option value="2">2 estrellas</option><option value="3">3 estrellas</option><option value="4">4 estrellas</option><option value="5">5 estrellas</option></select><label for="comentario">Comentario</label><textarea id="comentario" required placeholder="Cuéntanos cómo fue tu atención"></textarea><button type="submit">Guardar calificación</button>
+      </form>
+      <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+      <p class="ayuda">Módulo desarrollado por Ignacio. Los datos se guardan en este navegador para fines de demostración.</p>
+    </section>
+  </main>
+</body>
+</html>

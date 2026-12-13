@@ -321,3 +321,25 @@ legend {
     }
 
 }
+
+
+/* MENÚ DE MÓDULOS ADICIONALES */
+.menu-modulos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.menu-modulos a {
+    display: inline-block;
+    padding: 10px 14px;
+    color: var(--blanco);
+    font-weight: bold;
+    text-decoration: none;
+    background: var(--azul);
+    border-radius: 5px;
+}
+
+.menu-modulos a:hover {
+    background: var(--azul-oscuro);
+}
